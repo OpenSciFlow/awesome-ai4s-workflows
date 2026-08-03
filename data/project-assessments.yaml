@@ -209,6 +209,12 @@ assessments:
     weaknesses: "Less workflow-native and less AI-for-science-specific."
     relation_to_opensciflow: "Run capture reference."
     contact_priority: medium
+  - name: Jacobian
+    type: "exact mathematical computation tool"
+    strengths: "Agent-facing interfaces for exact computation and conjecture testing across several mathematical domains."
+    weaknesses: "A computation component rather than a workflow engine or provenance store."
+    relation_to_opensciflow: "Potential reproducible mathematical computation component for scientific research workflows."
+    contact_priority: low
   - name: BioBB
     type: "biomolecular simulation workflow building blocks"
     strengths: "Maintainer-reviewed description; strongly aligned with biomolecular workflow composition and explicit workflow metadata."
