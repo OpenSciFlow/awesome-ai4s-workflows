@@ -174,6 +174,11 @@ projects:
     domain: reproducible-research
     url: https://www.reprozip.org/
     relation: "Computational experiment capture/replay reference."
+  - name: Jacobian
+    category: reproducibility
+    domain: mathematics, scientific-computing, agent-tools
+    url: https://github.com/morluto/jacobian
+    relation: "Exact mathematical computations and conjecture testing for inspectable, reproducible research experiments."
   - name: BioBB
     category: biomolecular-workflows
     domain: biomolecular-simulation
