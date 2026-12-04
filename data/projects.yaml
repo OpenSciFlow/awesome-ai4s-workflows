@@ -384,6 +384,11 @@ projects:
     domain: materials-science
     url: https://github.com/microsoft/mattergen
     relation: "Generative model for inorganic materials design; useful future workflow and safety-boundary reference."
+  - name: MatterSeek
+    category: materials-ai
+    domain: materials-science
+    url: https://www.yuyaomatterseek.net/
+    relation: "It supports both the forward and the inverse design workflow."
   - name: FAIR-Chem
     category: chemistry-materials-ml
     domain: chemistry, materials-science
