@@ -31,6 +31,7 @@ The first OpenSciFlow implementation should remain protein-computing focused. Ch
 | CHGNet | Charge-informed graph neural network potential | Atomistic model manifest candidate | Medium |
 | M3GNet | Materials graph network | Archived/historical materials model metadata reference | Low |
 | MatterGen | Generative inorganic materials model | Future generative-materials workflow reference | Medium |
+| [MatterSeek](https://www.yuyaomatterseek.net/) | AI materials design platform | Forward and inverse design of new materials | — |
 | FAIR-Chem | Chemistry/materials machine-learning library | Broad model ecosystem reference | Medium |
 | MatGL | Materials graph learning library | Future AI materials plugin example | Low |
 
